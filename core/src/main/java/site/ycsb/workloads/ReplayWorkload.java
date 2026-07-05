@@ -27,10 +27,10 @@ import site.ycsb.generator.Generator;
 import site.ycsb.generator.ConstantIntegerGenerator;
 import site.ycsb.generator.HotspotIntegerGenerator;
 import site.ycsb.generator.HistogramGenerator;
-import site.ycsb.generator.IntegerGenerator;
+import site.ycsb.generator.NumberGenerator;
 import site.ycsb.generator.ScrambledZipfianGenerator;
 import site.ycsb.generator.SkewedLatestGenerator;
-import site.ycsb.generator.UniformIntegerGenerator;
+import site.ycsb.generator.UniformLongGenerator;
 import site.ycsb.generator.ZipfianGenerator;
 import site.ycsb.measurements.Measurements;
 
@@ -137,7 +137,7 @@ public class ReplayWorkload extends Workload
 	/**
 	 * Generator object that produces field lengths.  The value of this depends on the properties that start with "FIELD_LENGTH_".
 	 */
-	IntegerGenerator fieldlengthgenerator;
+	NumberGenerator fieldlengthgenerator;
 	
 	/**
 	 * The name of the property for deciding whether to read one field (false) or all fields (true) of a record.
@@ -341,17 +341,17 @@ public class ReplayWorkload extends Workload
    */
   public static final String HOTSPOT_OPN_FRACTION_DEFAULT = "0.8";
 	
-	IntegerGenerator keysequence;
+	NumberGenerator keysequence;
 
 	DiscreteGenerator operationchooser;
 
-	IntegerGenerator keychooser;
+	NumberGenerator keychooser;
 
 	Generator fieldchooser;
 
 	CounterGenerator transactioninsertkeysequence;
 	
-	IntegerGenerator scanlength;
+	NumberGenerator scanlength;
 	
 	boolean orderedinserts;
 
@@ -381,15 +381,15 @@ public class ReplayWorkload extends Workload
     
     
     
-	protected static IntegerGenerator getFieldLengthGenerator(Properties p) throws WorkloadException{
-		IntegerGenerator fieldlengthgenerator;
+	protected static NumberGenerator getFieldLengthGenerator(Properties p) throws WorkloadException{
+		NumberGenerator fieldlengthgenerator;
 		String fieldlengthdistribution = p.getProperty(FIELD_LENGTH_DISTRIBUTION_PROPERTY, FIELD_LENGTH_DISTRIBUTION_PROPERTY_DEFAULT);
 		int fieldlength=Integer.parseInt(p.getProperty(FIELD_LENGTH_PROPERTY,FIELD_LENGTH_PROPERTY_DEFAULT));
 		String fieldlengthhistogram = p.getProperty(FIELD_LENGTH_HISTOGRAM_FILE_PROPERTY, FIELD_LENGTH_HISTOGRAM_FILE_PROPERTY_DEFAULT);
 		if(fieldlengthdistribution.compareTo("constant") == 0) {
 			fieldlengthgenerator = new ConstantIntegerGenerator(fieldlength);
 		} else if(fieldlengthdistribution.compareTo("uniform") == 0) {
-			fieldlengthgenerator = new UniformIntegerGenerator(1, fieldlength);
+			fieldlengthgenerator = new UniformLongGenerator(1, fieldlength);
 		} else if(fieldlengthdistribution.compareTo("zipfian") == 0) {
 			fieldlengthgenerator = new ZipfianGenerator(1, fieldlength);
 		} else if(fieldlengthdistribution.compareTo("histogram") == 0) {
@@ -512,7 +512,7 @@ public class ReplayWorkload extends Workload
 		transactioninsertkeysequence=new CounterGenerator(recordcount);
 		if (requestdistrib.compareTo("uniform")==0)
 		{
-			keychooser=new UniformIntegerGenerator(0,recordcount-1);
+			keychooser=new UniformLongGenerator(0,recordcount-1);
 		}
 		else if (requestdistrib.compareTo("zipfian")==0)
 		{
@@ -546,11 +546,11 @@ public class ReplayWorkload extends Workload
 			throw new WorkloadException("Unknown request distribution \""+requestdistrib+"\"");
 		}
 
-		fieldchooser=new UniformIntegerGenerator(0,fieldcount-1);
+		fieldchooser=new UniformLongGenerator(0,fieldcount-1);
 		
 		if (scanlengthdistrib.compareTo("uniform")==0)
 		{
-			scanlength=new UniformIntegerGenerator(1,maxscanlength);
+			scanlength=new UniformLongGenerator(1,maxscanlength);
 		}
 		else if (scanlengthdistrib.compareTo("zipfian")==0)
 		{
@@ -671,7 +671,7 @@ public class ReplayWorkload extends Workload
                 
                 //jose viteri 16/11/16
                 //define si se lee desde el trace
-                int fieldSize = fieldlengthgenerator.nextInt();
+                int fieldSize = fieldlengthgenerator.nextValue().intValue();
                 if (sizefromtrace){
                     fieldSize = Integer.parseInt(trace[3]);
                 }
@@ -679,10 +679,7 @@ public class ReplayWorkload extends Workload
 		HashMap<String, ByteIterator> values = buildValues(dbkey, fieldSize);
                 //System.out.println("" + dbkey);
                 //System.out.println(fieldSize);
-		if (db.insert(table,dbkey,values) == 0)
-			return true;
-		else
-			return false;
+		return db.insert(table, dbkey, values).isOk();
 	}
 
 	/**
@@ -705,7 +702,7 @@ public class ReplayWorkload extends Workload
                 
                 //Jose viteri 16/11/16
                 //define si se lee desde el trace
-                int fieldSize = fieldlengthgenerator.nextInt();
+                int fieldSize = fieldlengthgenerator.nextValue().intValue();
                 if (sizefromtrace){
                     fieldSize = Integer.parseInt(trace[3]);
                 }
@@ -795,15 +792,15 @@ public class ReplayWorkload extends Workload
         if(keychooser instanceof ExponentialGenerator) {
             do
                 {
-                    keynum=transactioninsertkeysequence.lastInt() - keychooser.nextInt();
+                    keynum=transactioninsertkeysequence.lastValue().intValue() - keychooser.nextValue().intValue();
                 }
             while(keynum < 0);
         } else {
             do
                 {
-                    keynum=keychooser.nextInt();
+                    keynum=keychooser.nextValue().intValue();
                 }
-            while (keynum > transactioninsertkeysequence.lastInt());
+            while (keynum > transactioninsertkeysequence.lastValue().intValue());
         }
         return keynum;
     }
@@ -877,7 +874,7 @@ public class ReplayWorkload extends Workload
 		    new HashMap<String,ByteIterator>();
 
 		
-		long ist=_measurements.getIntendedtartTimeNs();
+		long ist=_measurements.getIntendedStartTimeNs();
 	    	long st = System.nanoTime();
 		db.read(table,keyname,fields,cells);
 		
@@ -897,7 +894,7 @@ public class ReplayWorkload extends Workload
 	public void doTransactionScan(DB db, String startkeyname)
 	{
 		//choose a random scan length
-		int len=scanlength.nextInt();
+		int len=scanlength.nextValue().intValue();
 
 		HashSet<String> fields=null;
 
