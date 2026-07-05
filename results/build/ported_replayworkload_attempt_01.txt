@@ -1,0 +1,699 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] YCSB Root                                                          [pom]
+[INFO] Core YCSB                                                          [jar]
+[INFO] Per Datastore Binding descriptor                                   [jar]
+[INFO] YCSB Datastore Binding Parent                                      [pom]
+[INFO] Redis DB Binding                                                   [jar]
+[INFO] 
+[INFO] ---------------------------< site.ycsb:root >---------------------------
+[INFO] Building YCSB Root 0.18.0-SNAPSHOT                                 [1/5]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ root ---
+[INFO] Deleting C:\dev\KV-replay\target
+[INFO] 
+[INFO] --- enforcer:3.0.0-M1:enforce (enforce-maven) @ root ---
+[INFO] 
+[INFO] --- checkstyle:2.16:check (validate) @ root ---
+[INFO] 
+[INFO] ---------------------------< site.ycsb:core >---------------------------
+[INFO] Building Core YCSB 0.18.0-SNAPSHOT                                 [2/5]
+[INFO]   from core\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ core ---
+[INFO] Deleting C:\dev\KV-replay\core\target
+[INFO] 
+[INFO] --- enforcer:3.0.0-M1:enforce (enforce-maven) @ core ---
+[INFO] 
+[INFO] --- checkstyle:2.16:check (validate) @ core ---
+[INFO] There are 641 errors reported by Checkstyle 6.2 with checkstyle.xml ruleset.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[63] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[68] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[69] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[71] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[72] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[76:1] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[78:1] (whitespace) FileTabCharacter: File contains tab characters (this is the first instance).
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[81] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[86] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[88] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[88:30] (design) VisibilityModifier: La variable 'table' debe ser privada y tener métodos de acceso.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[94] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[101] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[103] (indentation) Indentation: member def type en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[103:13] (design) VisibilityModifier: La variable 'fieldcount' debe ser privada y tener métodos de acceso.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[105] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[108] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[110] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[113] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[117] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[122] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[126] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[129] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[131] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[135] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[138] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[140] (indentation) Indentation: member def type en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[140:26] (design) VisibilityModifier: La variable 'fieldlengthgenerator' debe ser privada y tener métodos de acceso.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[145] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[150] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[152] (indentation) Indentation: member def type en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[152:17] (design) VisibilityModifier: La variable 'readallfields' debe ser privada y tener métodos de acceso.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[157] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[162] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[164] (indentation) Indentation: member def type en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[164:17] (design) VisibilityModifier: La variable 'writeallfields' debe ser privada y tener métodos de acceso.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[169] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[174] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[176] (indentation) Indentation: member def type en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[176:17] (design) VisibilityModifier: La variable 'ascache' debe ser privada y tener métodos de acceso.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[181] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[186] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[188] (indentation) Indentation: member def type en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[188:17] (design) VisibilityModifier: La variable 'withtimestamp' debe ser privada y tener métodos de acceso.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[192] (indentation) Indentation: member def type en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[192:16] (design) VisibilityModifier: La variable 'prevtimestamp' debe ser privada y tener métodos de acceso.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[196] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[198] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[203] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[205] (indentation) Indentation: member def type en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[205:17] (design) VisibilityModifier: La variable 'withsleep' debe ser privada y tener métodos de acceso.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[229:21] (naming) MemberName: El nombre 'DATA_INT_MATCH' debe coincidir con el patrón '^[a-z][a-zA-Z0-9]*$'.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[230:21] (naming) MemberName: El nombre 'DATA_INT_DEVIATE' debe coincidir con el patrón '^[a-z][a-zA-Z0-9]*$'.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[231:21] (naming) MemberName: El nombre 'DATA_INT_UNEXPECTED_NULL' debe coincidir con el patrón '^[a-z][a-zA-Z0-9]*$'.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[237] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[242] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[247] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[252] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[257] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[262] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[267] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[272] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[277] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[282] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[285] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[287] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[289] (javadoc) JavadocStyle: La primera frase debería finalizar con un punto.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[292] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[294] (javadoc) JavadocStyle: La primera frase debería finalizar con un punto.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[297] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[302] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[305] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[307] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[312] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[317] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[322] (indentation) Indentation: member def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[344] (indentation) Indentation: member def type en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[344:26] (design) VisibilityModifier: La variable 'keysequence' debe ser privada y tener métodos de acceso.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[346] (indentation) Indentation: member def type en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[346:27] (design) VisibilityModifier: La variable 'operationchooser' debe ser privada y tener métodos de acceso.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[348] (indentation) Indentation: member def type en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[348:26] (design) VisibilityModifier: La variable 'keychooser' debe ser privada y tener métodos de acceso.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[350] (indentation) Indentation: member def type en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[350:19] (design) VisibilityModifier: La variable 'fieldchooser' debe ser privada y tener métodos de acceso.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[352] (indentation) Indentation: member def type en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[352:26] (design) VisibilityModifier: La variable 'transactioninsertkeysequence' debe ser privada y tener métodos de acceso.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[354] (indentation) Indentation: member def type en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[354:26] (design) VisibilityModifier: La variable 'scanlength' debe ser privada y tener métodos de acceso.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[356] (indentation) Indentation: member def type en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[356:17] (design) VisibilityModifier: La variable 'orderedinserts' debe ser privada y tener métodos de acceso.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[358] (indentation) Indentation: member def type en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[358:13] (design) VisibilityModifier: La variable 'recordcount' debe ser privada y tener métodos de acceso.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[360] (indentation) Indentation: member def type en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[360:24] (design) VisibilityModifier: La variable 'tracefile' debe ser privada y tener métodos de acceso.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[362] (indentation) Indentation: member def modifier en el nivel de sangrado 4 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[362:26] (naming) MemberName: El nombre '_measurements' debe coincidir con el patrón '^[a-z][a-zA-Z0-9]*$'.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[373] (indentation) Indentation: member def modifier en el nivel de sangrado 4 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[375] (javadoc) JavadocStyle: La primera frase debería finalizar con un punto.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[378] (indentation) Indentation: member def modifier en el nivel de sangrado 4 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[380] (indentation) Indentation: member def type en el nivel de sangrado 4 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[380:13] (design) VisibilityModifier: La variable 'sizefromtrace' debe ser privada y tener métodos de acceso.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[384] (indentation) Indentation: method def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[385] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[385] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[386] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[386] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[386] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[387] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[387] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[387:86] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[388] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[388] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[388] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[389] (indentation) Indentation: if en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[390] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[391] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[392] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[393] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[394] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[395] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[396] (indentation) Indentation: try en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[397] (indentation) Indentation: try el descendiente en el nivel de sangrado 32 no está al nivel correcto, 8
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[398] (indentation) Indentation: try rcurly en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[399] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[399] (indentation) Indentation: catch el descendiente en el nivel de sangrado 32 no está al nivel correcto, 8
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[400] (indentation) Indentation: catch rcurly en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[401] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[402] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[402] (indentation) Indentation: else el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[403] (indentation) Indentation: else rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[404] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[405] (indentation) Indentation: method def rcurly en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[411] (indentation) Indentation: method def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[411:9] (sizes) MethodLength: El tamaño del método es 176 líneas (máximas permitidas 150).
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[412] (indentation) Indentation: method def lcurly en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[412:9] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[413] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[413:58] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[418] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[418:84] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[422] (indentation) Indentation: if en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[423] (indentation) Indentation: if el descendiente en el nivel de sangrado 20 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[423:35] (whitespace) NoWhitespaceBefore: ';' está precedido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[424] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[425] (indentation) Indentation: else el descendiente en el nivel de sangrado 20 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[425:84] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[426] (indentation) Indentation: else rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[430] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[431] (indentation) Indentation: for en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[432] (indentation) Indentation: for el descendiente en el nivel de sangrado 20 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[433] (indentation) Indentation: for rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[434] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[436] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[436] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[436] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[436:97] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[437] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[437] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[437] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[437:101] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[438] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[438] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[438] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[438:101] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[439] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[439] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[439] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[439:97] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[440] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[440] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[440] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[440:119] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[441] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[442] (blocks) NeedBraces: La construcción 'if' debe usar '{}' (llaves).
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[442] (indentation) Indentation: if en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[444] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[444] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[444] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[444:83] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[445] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[445] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[445] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[445:91] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[446] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[446] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[446] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[446:90] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[448] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[448] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[448:86] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[450] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[450] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[450:91] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[451] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[451] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[451:93] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[455] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[455:78] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[456] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[456] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[456:90] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[457] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[457:82] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[459] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[459] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[462] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[462] (indentation) Indentation: if en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[463] (indentation) Indentation: if lcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[464] (indentation) Indentation: if el descendiente en el nivel de sangrado 18 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[465] (indentation) Indentation: if el descendiente en el nivel de sangrado 18 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[466] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[468] (indentation) Indentation: if en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[468:57] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[469] (indentation) Indentation: if lcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[470] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[471] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[471:17] (blocks) RightCurly: '}' debería estar en la misma línea.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[472] (indentation) Indentation: else en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[473] (indentation) Indentation: if lcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[473:17] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[474] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[474] (indentation) Indentation: if el descendiente en el nivel de sangrado 20 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[474] (indentation) Indentation: member def type en el nivel de sangrado 20 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[475] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[476] (indentation) Indentation: if el descendiente en el nivel de sangrado 20 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[476] (indentation) Indentation: member def type en el nivel de sangrado 20 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[477] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[478] (indentation) Indentation: if el descendiente en el nivel de sangrado 20 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[479] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[479:17] (blocks) RightCurly: '}' debería estar en la misma línea.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[480] (indentation) Indentation: else en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[481] (indentation) Indentation: else lcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[481:17] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[482] (indentation) Indentation: else el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[483] (indentation) Indentation: else rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[485] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[486] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[487] (indentation) Indentation: if en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[488] (indentation) Indentation: if lcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[488:17] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[489] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[489:66] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[490] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[492] (indentation) Indentation: if en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[493] (indentation) Indentation: if lcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[493:17] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[494] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[494:68] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[495] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[497] (indentation) Indentation: if en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[498] (indentation) Indentation: if lcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[498:17] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[499] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[499:68] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[500] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[502] (indentation) Indentation: if en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[503] (indentation) Indentation: if lcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[503:17] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[504] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[504:66] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[505] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[507] (indentation) Indentation: if en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[508] (indentation) Indentation: if lcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[508:17] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[509] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[509:77] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[510] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[512] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[513] (indentation) Indentation: if en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[514] (indentation) Indentation: if lcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[514:17] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[515] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[515:66] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[516] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[516:17] (blocks) RightCurly: '}' debería estar en la misma línea.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[517] (indentation) Indentation: else en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[518] (indentation) Indentation: if lcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[518:17] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[519] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[520] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[521] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[522] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[523] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[524] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[526] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[526] (indentation) Indentation: member def type en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[527] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[527] (indentation) Indentation: member def type en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[529] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[530] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[530:17] (blocks) RightCurly: '}' debería estar en la misma línea.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[531] (indentation) Indentation: else en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[532] (indentation) Indentation: if lcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[532:17] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[533] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[534] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[534:17] (blocks) RightCurly: '}' debería estar en la misma línea.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[535] (indentation) Indentation: else en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[536] (indentation) Indentation: if lcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[536:17] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[537] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[537] (indentation) Indentation: member def type en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[539] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[539] (indentation) Indentation: member def type en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[541] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[543] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[543:17] (blocks) RightCurly: '}' debería estar en la misma línea.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[544] (indentation) Indentation: else en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[545] (indentation) Indentation: else lcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[545:17] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[546] (indentation) Indentation: else el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[547] (indentation) Indentation: else rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[549] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[549:60] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[551] (indentation) Indentation: if en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[552] (indentation) Indentation: if lcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[552:17] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[553] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[553:66] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[554] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[554:17] (blocks) RightCurly: '}' debería estar en la misma línea.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[555] (indentation) Indentation: else en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[556] (indentation) Indentation: if lcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[556:17] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[557] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[557:59] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[558] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[558:17] (blocks) RightCurly: '}' debería estar en la misma línea.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[559] (indentation) Indentation: else en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[560] (indentation) Indentation: else lcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[560:17] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[561] (sizes) LineLength: La línea es mayor de 120 caracteres.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[561] (indentation) Indentation: else el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[562] (indentation) Indentation: else rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[564] (indentation) Indentation: if en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[565] (indentation) Indentation: if lcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[565:17] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[566] (indentation) Indentation: if el descendiente en el nivel de sangrado 18 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[567] (indentation) Indentation: if el descendiente en el nivel de sangrado 18 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[568] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[569] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[569] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[570] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[570] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[571] (indentation) Indentation: try en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[572] (indentation) Indentation: try el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[575] (indentation) Indentation: try el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[576] (indentation) Indentation: member def type en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[576] (indentation) Indentation: try el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[578] (indentation) Indentation: try el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[579] (indentation) Indentation: try el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[582] (indentation) Indentation: try rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[584] (indentation) Indentation: catch el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[585] (indentation) Indentation: catch el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[586] (indentation) Indentation: catch rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[587] (indentation) Indentation: method def rcurly en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[589] (indentation) Indentation: method def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[590] (indentation) Indentation: if en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[591] (indentation) Indentation: if lcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[591:17] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[592] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[593] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[594] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[595] (indentation) Indentation: method def rcurly en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[601:69] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[602:20] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[602:61] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[611] (indentation) Indentation: else el descendiente en el nivel de sangrado 8 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[613:24] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[623:20] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[623:62] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[632] (indentation) Indentation: else el descendiente en el nivel de sangrado 10 no está al nivel correcto, 8
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[634:27] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[643:79] (whitespace) ParenPad: ')' está precedido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[664] (indentation) Indentation: method def modifier en el nivel de sangrado 4 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[665] (indentation) Indentation: method def lcurly en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[665:9] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[667] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[667] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[668] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[668] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[668:24] (naming) LocalVariableName: El nombre 'dbkey_unpadded' debe coincidir con el patrón '^[a-z][a-zA-Z0-9]*$'.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[669] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[669] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[674] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[674] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[675] (indentation) Indentation: if en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[676] (indentation) Indentation: if el descendiente en el nivel de sangrado 20 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[677] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[679] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[679] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[682] (blocks) NeedBraces: La construcción 'if' debe usar '{}' (llaves).
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[682] (indentation) Indentation: if en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[682:17] (coding) SimplifyBooleanReturn: Se puede eliminar la lógica condicional.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[682:37] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[682:43] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[684] (blocks) NeedBraces: La construcción 'else' debe usar '{}' (llaves).
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[684] (indentation) Indentation: else en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[686] (indentation) Indentation: method def rcurly en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[695] (indentation) Indentation: method def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[696] (indentation) Indentation: method def lcurly en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[696:9] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[697] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[697] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[698] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[698] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[700] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[700] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[700:24] (naming) LocalVariableName: El nombre 'dbkey_unpadded' debe coincidir con el patrón '^[a-z][a-zA-Z0-9]*$'.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[701] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[701] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[708] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[708] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[709] (indentation) Indentation: if en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[710] (indentation) Indentation: if el descendiente en el nivel de sangrado 20 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[711] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[715] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[715] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[716] (indentation) Indentation: if en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[717] (indentation) Indentation: if en el nivel de sangrado 19 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[718] (indentation) Indentation: if lcurly en el nivel de sangrado 19 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[718:20] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[721] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 8
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[722] (indentation) Indentation: if rcurly en el nivel de sangrado 19 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[722:20] (blocks) RightCurly: '}' debería estar en la misma línea.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[723] (indentation) Indentation: else en el nivel de sangrado 19 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[724] (indentation) Indentation: else lcurly en el nivel de sangrado 19 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[724:20] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[727] (indentation) Indentation: else el descendiente en el nivel de sangrado 24 no está al nivel correcto, 8
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[727] (indentation) Indentation: member def type en el nivel de sangrado 24 no está al nivel correcto, 8
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[728] (indentation) Indentation: else el descendiente en el nivel de sangrado 24 no está al nivel correcto, 8
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[729] (indentation) Indentation: else el descendiente en el nivel de sangrado 24 no está al nivel correcto, 8
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[730] (indentation) Indentation: else rcurly en el nivel de sangrado 19 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[732] (indentation) Indentation: try en el nivel de sangrado 19 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[733] (indentation) Indentation: try el descendiente en el nivel de sangrado 24 no está al nivel correcto, 8
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[734] (indentation) Indentation: try rcurly en el nivel de sangrado 19 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[735] (indentation) Indentation: catch el descendiente en el nivel de sangrado 32 no está al nivel correcto, 8
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[736] (indentation) Indentation: catch rcurly en el nivel de sangrado 19 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[737] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[739] (indentation) Indentation: if en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[740] (indentation) Indentation: if lcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[740:17] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[742] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[742:46] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[743] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[743:17] (blocks) RightCurly: '}' debería estar en la misma línea.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[744] (indentation) Indentation: else en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[745] (indentation) Indentation: if lcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[745:17] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[747] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[747:48] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[748] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[748:17] (blocks) RightCurly: '}' debería estar en la misma línea.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[749] (indentation) Indentation: else en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[750] (indentation) Indentation: if lcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[750:17] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[752] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[752:48] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[753] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[753:17] (blocks) RightCurly: '}' debería estar en la misma línea.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[754] (indentation) Indentation: else en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[755] (indentation) Indentation: if lcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[755:17] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[756] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[756:46] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[757] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[757:17] (blocks) RightCurly: '}' debería estar en la misma línea.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[758] (indentation) Indentation: else en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[759] (indentation) Indentation: else lcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[759:17] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[761] (indentation) Indentation: else el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[761:57] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[762] (indentation) Indentation: else rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[764] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[765] (indentation) Indentation: method def rcurly en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[776:55] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[793] (indentation) Indentation: method def modifier en el nivel de sangrado 4 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[794] (indentation) Indentation: member def type en el nivel de sangrado 8 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[794] (indentation) Indentation: method def el descendiente en el nivel de sangrado 8 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[795] (indentation) Indentation: if en el nivel de sangrado 8 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[796] (indentation) Indentation: do..while en el nivel de sangrado 12 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[797] (indentation) Indentation: do..while lcurly en el nivel de sangrado 16 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[797:17] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[798] (indentation) Indentation: do..while el descendiente en el nivel de sangrado 20 no está al nivel correcto, 8
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[799] (indentation) Indentation: do..while rcurly en el nivel de sangrado 16 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[801] (indentation) Indentation: if rcurly en el nivel de sangrado 8 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[802] (indentation) Indentation: do..while en el nivel de sangrado 12 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[803] (indentation) Indentation: do..while lcurly en el nivel de sangrado 16 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[803:17] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[804] (indentation) Indentation: do..while el descendiente en el nivel de sangrado 20 no está al nivel correcto, 8
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[805] (indentation) Indentation: do..while rcurly en el nivel de sangrado 16 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[807] (indentation) Indentation: else rcurly en el nivel de sangrado 8 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[808] (indentation) Indentation: method def el descendiente en el nivel de sangrado 8 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[809] (indentation) Indentation: method def rcurly en el nivel de sangrado 4 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[811] (indentation) Indentation: method def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[812] (indentation) Indentation: method def lcurly en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[812:9] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[813] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[813] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[815] (indentation) Indentation: if en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[816] (indentation) Indentation: if lcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[816:17] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[818] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[818] (indentation) Indentation: member def type en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[820] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[821] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[822] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[824] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[824] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[824:32] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[825] (indentation) Indentation: new en el nivel de sangrado 9 no está al nivel correcto, 10
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[825:36] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[826] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[826:31] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[826:39] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[826:46] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[829] (indentation) Indentation: if en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[831] (indentation) Indentation: if el descendiente en el nivel de sangrado 19 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[831:43] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[832] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[834] (indentation) Indentation: if en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[836] (indentation) Indentation: if el descendiente en el nivel de sangrado 18 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[837] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[838] (indentation) Indentation: method def rcurly en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[841] (indentation) Indentation: method def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[842] (indentation) Indentation: method def lcurly en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[844] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[844] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[846] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[846] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[848] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[848] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[850] (indentation) Indentation: if en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[851] (indentation) Indentation: if lcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[851:17] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[853] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[853] (indentation) Indentation: member def type en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[855] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[856] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[857] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[859] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[859] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[859:32] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[861] (indentation) Indentation: if en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[862] (indentation) Indentation: if lcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[862:17] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[865] (indentation) Indentation: if el descendiente en el nivel de sangrado 19 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[866] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[866:17] (blocks) RightCurly: '}' debería estar en la misma línea.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[867] (indentation) Indentation: else en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[868] (indentation) Indentation: else lcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[868:17] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[871] (indentation) Indentation: else el descendiente en el nivel de sangrado 19 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[872] (indentation) Indentation: else rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[876] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[876] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[876:32] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[877:40] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[880] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[880] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[881] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[881] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[882] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[882:31] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[882:39] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[882:46] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[884] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[884:33] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[884:41] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[886] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[886] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[888] (indentation) Indentation: if en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[890] (indentation) Indentation: if el descendiente en el nivel de sangrado 18 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[891] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[893] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[894] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[895] (indentation) Indentation: method def rcurly en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[897] (indentation) Indentation: method def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[898] (indentation) Indentation: method def lcurly en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[898:9] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[900] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[900] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[902] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[902] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[904] (indentation) Indentation: if en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[905] (indentation) Indentation: if lcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[905:17] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[907] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[907] (indentation) Indentation: member def type en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[909] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[910] (indentation) Indentation: if el descendiente en el nivel de sangrado 24 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[911] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[913] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[913:31] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[913:44] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[913:48] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[913:55] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[913:81] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[914] (indentation) Indentation: method def rcurly en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[917] (indentation) Indentation: method def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[918] (indentation) Indentation: method def lcurly en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[918:9] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[919] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[919] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[919:32] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[921] (indentation) Indentation: if en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[922] (indentation) Indentation: if lcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[922:17] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[925] (indentation) Indentation: if el descendiente en el nivel de sangrado 19 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[926] (indentation) Indentation: if rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[926:17] (blocks) RightCurly: '}' debería estar en la misma línea.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[927] (indentation) Indentation: else en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[928] (indentation) Indentation: else lcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[928:17] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[931] (indentation) Indentation: else el descendiente en el nivel de sangrado 19 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[932] (indentation) Indentation: else rcurly en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[934] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[934:33] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[934:41] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[935] (indentation) Indentation: method def rcurly en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[938] (indentation) Indentation: method def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[939] (indentation) Indentation: method def lcurly en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[939:9] (blocks) LeftCurly: '{' debería estar en la línea anterior.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[941] (indentation) Indentation: member def type en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[941] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[942] (indentation) Indentation: method def el descendiente en el nivel de sangrado 16 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[942:33] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[942:39] (whitespace) WhitespaceAfter: ',' no está seguido de espacio en blanco.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[943] (indentation) Indentation: method def rcurly en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[945] (javadoc) JavadocStyle: La primera frase debería finalizar con un punto.
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[953] (indentation) Indentation: method def modifier en el nivel de sangrado 8 no está al nivel correcto, 2
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[955] (indentation) Indentation: member def type en el nivel de sangrado 12 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[955] (indentation) Indentation: method def el descendiente en el nivel de sangrado 12 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[957] (indentation) Indentation: try en el nivel de sangrado 16 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[958] (indentation) Indentation: try el descendiente en el nivel de sangrado 20 no está al nivel correcto, 8
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[959] (indentation) Indentation: try rcurly en el nivel de sangrado 16 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[960] (indentation) Indentation: catch el descendiente en el nivel de sangrado 20 no está al nivel correcto, 8
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[961] (indentation) Indentation: catch rcurly en el nivel de sangrado 16 no está al nivel correcto, 6
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[963] (indentation) Indentation: block rcurly en el nivel de sangrado 12 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[964] (indentation) Indentation: method def el descendiente en el nivel de sangrado 12 no está al nivel correcto, 4
+[ERROR] src\main\java\site\ycsb\workloads\ReplayWorkload.java[965] (indentation) Indentation: method def rcurly en el nivel de sangrado 8 no está al nivel correcto, 2
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for YCSB Root 0.18.0-SNAPSHOT:
+[INFO] 
+[INFO] YCSB Root .......................................... SUCCESS [  0.901 s]
+[INFO] Core YCSB .......................................... FAILURE [  0.579 s]
+[INFO] Per Datastore Binding descriptor ................... SKIPPED
+[INFO] YCSB Datastore Binding Parent ...................... SKIPPED
+[INFO] Redis DB Binding ................................... SKIPPED
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.681 s
+[INFO] Finished at: 2026-07-05T18:40:28-05:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-checkstyle-plugin:2.16:check (validate) on project core: You have 641 Checkstyle violations. -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+[ERROR] 
+[ERROR] After correcting the problems, you can resume the build with the command
+[ERROR]   mvn <args> -rf :core
