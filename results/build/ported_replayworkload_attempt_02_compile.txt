@@ -1,0 +1,163 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] YCSB Root                                                          [pom]
+[INFO] Core YCSB                                                          [jar]
+[INFO] 
+[INFO] ---------------------------< site.ycsb:root >---------------------------
+[INFO] Building YCSB Root 0.18.0-SNAPSHOT                                 [1/2]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ root ---
+[INFO] Deleting C:\dev\KV-replay\target
+[INFO] 
+[INFO] --- enforcer:3.0.0-M1:enforce (enforce-maven) @ root ---
+[INFO] 
+[INFO] --- checkstyle:2.16:check (validate) @ root ---
+[INFO] 
+[INFO] ---------------------------< site.ycsb:core >---------------------------
+[INFO] Building Core YCSB 0.18.0-SNAPSHOT                                 [2/2]
+[INFO]   from core\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ core ---
+[INFO] Deleting C:\dev\KV-replay\core\target
+[INFO] 
+[INFO] --- enforcer:3.0.0-M1:enforce (enforce-maven) @ core ---
+[INFO] 
+[INFO] --- checkstyle:2.16:check (validate) @ core ---
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ core ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] The encoding used to copy filtered properties files has not been set. This means that the same encoding will be used to copy filtered properties files as when copying other filtered resources. This might not be what you want! Run your build with --debug to see which files might be affected. Read more at https://maven.apache.org/plugins/maven-resources-plugin/examples/filtering-properties-files.html
+[INFO] 
+[INFO] --- compiler:3.7.0:compile (default-compile) @ core ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 64 source files to C:\dev\KV-replay\core\target\classes
+[INFO] /C:/dev/KV-replay/core/src/main/java/site/ycsb/DBFactory.java: Some input files use or override a deprecated API.
+[INFO] /C:/dev/KV-replay/core/src/main/java/site/ycsb/DBFactory.java: Recompile with -Xlint:deprecation for details.
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/dev/KV-replay/core/src/main/java/site/ycsb/workloads/ReplayWorkload.java:[30,27] cannot find symbol
+  symbol:   class IntegerGenerator
+  location: package site.ycsb.generator
+[ERROR] /C:/dev/KV-replay/core/src/main/java/site/ycsb/workloads/ReplayWorkload.java:[33,27] cannot find symbol
+  symbol:   class UniformIntegerGenerator
+  location: package site.ycsb.generator
+[ERROR] /C:/dev/KV-replay/core/src/main/java/site/ycsb/workloads/ReplayWorkload.java:[140,9] cannot find symbol
+  symbol:   class IntegerGenerator
+  location: class site.ycsb.workloads.ReplayWorkload
+[ERROR] /C:/dev/KV-replay/core/src/main/java/site/ycsb/workloads/ReplayWorkload.java:[344,9] cannot find symbol
+  symbol:   class IntegerGenerator
+  location: class site.ycsb.workloads.ReplayWorkload
+[ERROR] /C:/dev/KV-replay/core/src/main/java/site/ycsb/workloads/ReplayWorkload.java:[348,9] cannot find symbol
+  symbol:   class IntegerGenerator
+  location: class site.ycsb.workloads.ReplayWorkload
+[ERROR] /C:/dev/KV-replay/core/src/main/java/site/ycsb/workloads/ReplayWorkload.java:[354,9] cannot find symbol
+  symbol:   class IntegerGenerator
+  location: class site.ycsb.workloads.ReplayWorkload
+[ERROR] /C:/dev/KV-replay/core/src/main/java/site/ycsb/workloads/ReplayWorkload.java:[384,26] cannot find symbol
+  symbol:   class IntegerGenerator
+  location: class site.ycsb.workloads.ReplayWorkload
+[ERROR] /C:/dev/KV-replay/core/src/main/java/site/ycsb/workloads/ReplayWorkload.java:[385,17] cannot find symbol
+  symbol:   class IntegerGenerator
+  location: class site.ycsb.workloads.ReplayWorkload
+[ERROR] /C:/dev/KV-replay/core/src/main/java/site/ycsb/workloads/ReplayWorkload.java:[392,52] cannot find symbol
+  symbol:   class UniformIntegerGenerator
+  location: class site.ycsb.workloads.ReplayWorkload
+[ERROR] /C:/dev/KV-replay/core/src/main/java/site/ycsb/workloads/ReplayWorkload.java:[515,40] cannot find symbol
+  symbol:   class UniformIntegerGenerator
+  location: class site.ycsb.workloads.ReplayWorkload
+[ERROR] /C:/dev/KV-replay/core/src/main/java/site/ycsb/workloads/ReplayWorkload.java:[549,34] cannot find symbol
+  symbol:   class UniformIntegerGenerator
+  location: class site.ycsb.workloads.ReplayWorkload
+[ERROR] /C:/dev/KV-replay/core/src/main/java/site/ycsb/workloads/ReplayWorkload.java:[553,40] cannot find symbol
+  symbol:   class UniformIntegerGenerator
+  location: class site.ycsb.workloads.ReplayWorkload
+[ERROR] /C:/dev/KV-replay/core/src/main/java/site/ycsb/workloads/ReplayWorkload.java:[682,51] bad operand types for binary operator '=='
+  first type:  site.ycsb.Status
+  second type: int
+[ERROR] /C:/dev/KV-replay/core/src/main/java/site/ycsb/workloads/ReplayWorkload.java:[798,56] cannot find symbol
+  symbol:   method lastInt()
+  location: variable transactioninsertkeysequence of type site.ycsb.generator.CounterGenerator
+[ERROR] /C:/dev/KV-replay/core/src/main/java/site/ycsb/workloads/ReplayWorkload.java:[806,57] cannot find symbol
+  symbol:   method lastInt()
+  location: variable transactioninsertkeysequence of type site.ycsb.generator.CounterGenerator
+[ERROR] /C:/dev/KV-replay/core/src/main/java/site/ycsb/workloads/ReplayWorkload.java:[880,39] cannot find symbol
+  symbol:   method getIntendedtartTimeNs()
+  location: variable _measurements of type site.ycsb.measurements.Measurements
+[INFO] 16 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for YCSB Root 0.18.0-SNAPSHOT:
+[INFO] 
+[INFO] YCSB Root .......................................... SUCCESS [  0.664 s]
+[INFO] Core YCSB .......................................... FAILURE [  1.260 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.130 s
+[INFO] Finished at: 2026-07-05T18:51:49-05:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.7.0:compile (default-compile) on project core: Compilation failure: Compilation failure: 
+[ERROR] /C:/dev/KV-replay/core/src/main/java/site/ycsb/workloads/ReplayWorkload.java:[30,27] cannot find symbol
+[ERROR]   symbol:   class IntegerGenerator
+[ERROR]   location: package site.ycsb.generator
+[ERROR] /C:/dev/KV-replay/core/src/main/java/site/ycsb/workloads/ReplayWorkload.java:[33,27] cannot find symbol
+[ERROR]   symbol:   class UniformIntegerGenerator
+[ERROR]   location: package site.ycsb.generator
+[ERROR] /C:/dev/KV-replay/core/src/main/java/site/ycsb/workloads/ReplayWorkload.java:[140,9] cannot find symbol
+[ERROR]   symbol:   class IntegerGenerator
+[ERROR]   location: class site.ycsb.workloads.ReplayWorkload
+[ERROR] /C:/dev/KV-replay/core/src/main/java/site/ycsb/workloads/ReplayWorkload.java:[344,9] cannot find symbol
+[ERROR]   symbol:   class IntegerGenerator
+[ERROR]   location: class site.ycsb.workloads.ReplayWorkload
+[ERROR] /C:/dev/KV-replay/core/src/main/java/site/ycsb/workloads/ReplayWorkload.java:[348,9] cannot find symbol
+[ERROR]   symbol:   class IntegerGenerator
+[ERROR]   location: class site.ycsb.workloads.ReplayWorkload
+[ERROR] /C:/dev/KV-replay/core/src/main/java/site/ycsb/workloads/ReplayWorkload.java:[354,9] cannot find symbol
+[ERROR]   symbol:   class IntegerGenerator
+[ERROR]   location: class site.ycsb.workloads.ReplayWorkload
+[ERROR] /C:/dev/KV-replay/core/src/main/java/site/ycsb/workloads/ReplayWorkload.java:[384,26] cannot find symbol
+[ERROR]   symbol:   class IntegerGenerator
+[ERROR]   location: class site.ycsb.workloads.ReplayWorkload
+[ERROR] /C:/dev/KV-replay/core/src/main/java/site/ycsb/workloads/ReplayWorkload.java:[385,17] cannot find symbol
+[ERROR]   symbol:   class IntegerGenerator
+[ERROR]   location: class site.ycsb.workloads.ReplayWorkload
+[ERROR] /C:/dev/KV-replay/core/src/main/java/site/ycsb/workloads/ReplayWorkload.java:[392,52] cannot find symbol
+[ERROR]   symbol:   class UniformIntegerGenerator
+[ERROR]   location: class site.ycsb.workloads.ReplayWorkload
+[ERROR] /C:/dev/KV-replay/core/src/main/java/site/ycsb/workloads/ReplayWorkload.java:[515,40] cannot find symbol
+[ERROR]   symbol:   class UniformIntegerGenerator
+[ERROR]   location: class site.ycsb.workloads.ReplayWorkload
+[ERROR] /C:/dev/KV-replay/core/src/main/java/site/ycsb/workloads/ReplayWorkload.java:[549,34] cannot find symbol
+[ERROR]   symbol:   class UniformIntegerGenerator
+[ERROR]   location: class site.ycsb.workloads.ReplayWorkload
+[ERROR] /C:/dev/KV-replay/core/src/main/java/site/ycsb/workloads/ReplayWorkload.java:[553,40] cannot find symbol
+[ERROR]   symbol:   class UniformIntegerGenerator
+[ERROR]   location: class site.ycsb.workloads.ReplayWorkload
+[ERROR] /C:/dev/KV-replay/core/src/main/java/site/ycsb/workloads/ReplayWorkload.java:[682,51] bad operand types for binary operator '=='
+[ERROR]   first type:  site.ycsb.Status
+[ERROR]   second type: int
+[ERROR] /C:/dev/KV-replay/core/src/main/java/site/ycsb/workloads/ReplayWorkload.java:[798,56] cannot find symbol
+[ERROR]   symbol:   method lastInt()
+[ERROR]   location: variable transactioninsertkeysequence of type site.ycsb.generator.CounterGenerator
+[ERROR] /C:/dev/KV-replay/core/src/main/java/site/ycsb/workloads/ReplayWorkload.java:[806,57] cannot find symbol
+[ERROR]   symbol:   method lastInt()
+[ERROR]   location: variable transactioninsertkeysequence of type site.ycsb.generator.CounterGenerator
+[ERROR] /C:/dev/KV-replay/core/src/main/java/site/ycsb/workloads/ReplayWorkload.java:[880,39] cannot find symbol
+[ERROR]   symbol:   method getIntendedtartTimeNs()
+[ERROR]   location: variable _measurements of type site.ycsb.measurements.Measurements
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+[ERROR] 
+[ERROR] After correcting the problems, you can resume the build with the command
+[ERROR]   mvn <args> -rf :core
