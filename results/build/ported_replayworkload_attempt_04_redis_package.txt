@@ -90,7 +90,6 @@
 [INFO] --------------------------------[ pom ]---------------------------------
 [INFO] 
 [INFO] --- clean:3.2.0:clean (default-clean) @ binding-parent ---
-[INFO] Deleting C:\dev\KV-replay\binding-parent\target
 [INFO] 
 [INFO] --- enforcer:3.0.0-M1:enforce (enforce-maven) @ binding-parent ---
 [INFO] 
@@ -141,14 +140,14 @@ o  '*:sources'
 [INFO] ------------------------------------------------------------------------
 [INFO] Reactor Summary for YCSB Root 0.18.0-SNAPSHOT:
 [INFO] 
-[INFO] YCSB Root .......................................... SUCCESS [  0.663 s]
-[INFO] Core YCSB .......................................... SUCCESS [  2.277 s]
+[INFO] YCSB Root .......................................... SUCCESS [  0.667 s]
+[INFO] Core YCSB .......................................... SUCCESS [  2.289 s]
 [INFO] Per Datastore Binding descriptor ................... SUCCESS [  0.023 s]
-[INFO] YCSB Datastore Binding Parent ...................... SUCCESS [  0.399 s]
-[INFO] Redis DB Binding ................................... SUCCESS [  0.656 s]
+[INFO] YCSB Datastore Binding Parent ...................... SUCCESS [  0.390 s]
+[INFO] Redis DB Binding ................................... SUCCESS [  0.647 s]
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  4.235 s
-[INFO] Finished at: 2026-07-05T18:59:37-05:00
+[INFO] Total time:  4.241 s
+[INFO] Finished at: 2026-07-05T19:06:33-05:00
 [INFO] ------------------------------------------------------------------------
