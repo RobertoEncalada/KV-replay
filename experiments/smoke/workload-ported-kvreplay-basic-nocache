@@ -1,0 +1,17 @@
+recordcount=3
+operationcount=5
+
+workload=site.ycsb.workloads.ReplayWorkload
+
+readallfields=true
+writeallfields=true
+readproportion=1
+updateproportion=0
+scanproportion=0
+insertproportion=0
+requestdistribution=uniform
+
+tracefile=experiments/smoke/traces/minitrace.dat
+sizefromtrace=true
+withtimestamp=false
+ascache=false

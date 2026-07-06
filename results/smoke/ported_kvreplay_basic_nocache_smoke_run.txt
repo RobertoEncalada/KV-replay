@@ -1,0 +1,83 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------------< site.ycsb:core >---------------------------
+[INFO] Building Core YCSB 0.18.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- exec:3.6.3:java (default-cli) @ core ---
+Command line: -t -db site.ycsb.BasicDB -P experiments/smoke/workload-ported-kvreplay-basic-nocache -threads 1 -s
+YCSB Client 0.18.0-SNAPSHOT
+
+Loading workload...
+Starting test.
+***************** properties *****************
+"withtimestamp"="false"
+"updateproportion"="0"
+"scanproportion"="0"
+"tracefile"="experiments/smoke/traces/minitrace.dat"
+"writeallfields"="true"
+"threadcount"="1"
+"operationcount"="5"
+"ascache"="false"
+"readallfields"="true"
+"sizefromtrace"="true"
+"requestdistribution"="uniform"
+"dotransactions"="true"
+"insertproportion"="0"
+"workload"="site.ycsb.workloads.ReplayWorkload"
+"status"="true"
+"readproportion"="1"
+"recordcount"="3"
+"db"="site.ycsb.BasicDB"
+**********************************************
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+READ usertable AAAAAAAAAAAAAAAAAAAAAA1 [ <all fields>]
+2026-07-05 19:00:28:681 0 sec: 0 operations; est completion in 0 second 
+READ usertable AAAAAAAAAAAAAAAAAAAAAA2 [ <all fields>]
+UPDATE usertable AAAAAAAAAAAAAAAAAAAAAA1 [ field0=-@q?Mk(Jw+<0$Zm;J) @)%!|>%4$[!;#|77x%7.1Q;0Q!8Cu&Sy+0v,V1$Ec28r7Bi.6<5Sq2&>,!*=!j+7p F}&Oi!3j+Rk3_o:."9;$4H):Ve#E5",$)E)7>.=G96Y#9Nm1H# -v3H+!?$!Cw25x ]
+INSERT usertable AAAAAAAAAAAAAAAAAAAAAA3 [ field0= 1`6+8/]k>4$,:|"5z;]{2Mk<F18_9)8$5K/:X5,#r,L"R32[e'@y%7t??>'*6%Q7+O/ Hg<>v/U9$I?5Dq"1z'K# ]
+READ usertable AAAAAAAAAAAAAAAAAAAAAA3 [ <all fields>]
+2026-07-05 19:00:28:687 0 sec: 5 operations; 833,33 current ops/sec; [READ: Count=3, Max=454, Min=13, Avg=164,67, 50=27, 90=454, 99=454, 99.9=454, 99.99=454] [CLEANUP: Count=1, Max=0, Min=0, Avg=0, 50=0, 90=0, 99=0, 99.9=0, 99.99=0] [UPDATE: Count=1, Max=291, Min=291, Avg=291, 50=291, 90=291, 99=291, 99.9=291, 99.99=291] [INSERT: Count=1, Max=33, Min=33, Avg=33, 50=33, 90=33, 99=33, 99.9=33, 99.99=33] 
+[OVERALL], RunTime(ms), 6
+[OVERALL], Throughput(ops/sec), 833.3333333333334
+[TOTAL_GCS_G1_Young_Generation], Count, 2
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 4
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 66.66666666666666
+[TOTAL_GCS_G1_Old_Generation], Count, 0
+[TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
+[TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
+[TOTAL_GCs], Count, 2
+[TOTAL_GC_TIME], Time(ms), 4
+[TOTAL_GC_TIME_%], Time(%), 66.66666666666666
+[READ], Operations, 3
+[READ], AverageLatency(us), 164.66666666666666
+[READ], MinLatency(us), 13
+[READ], MaxLatency(us), 454
+[READ], 50thPercentileLatency(us), 27
+[READ], 95thPercentileLatency(us), 454
+[READ], 99thPercentileLatency(us), 454
+[READ], Return=OK, 3
+[CLEANUP], Operations, 1
+[CLEANUP], AverageLatency(us), 0.0
+[CLEANUP], MinLatency(us), 0
+[CLEANUP], MaxLatency(us), 0
+[CLEANUP], 50thPercentileLatency(us), 0
+[CLEANUP], 95thPercentileLatency(us), 0
+[CLEANUP], 99thPercentileLatency(us), 0
+[UPDATE], Operations, 1
+[UPDATE], AverageLatency(us), 291.0
+[UPDATE], MinLatency(us), 291
+[UPDATE], MaxLatency(us), 291
+[UPDATE], 50thPercentileLatency(us), 291
+[UPDATE], 95thPercentileLatency(us), 291
+[UPDATE], 99thPercentileLatency(us), 291
+[UPDATE], Return=OK, 1
+[INSERT], Operations, 1
+[INSERT], AverageLatency(us), 33.0
+[INSERT], MinLatency(us), 33
+[INSERT], MaxLatency(us), 33
+[INSERT], 50thPercentileLatency(us), 33
+[INSERT], 95thPercentileLatency(us), 33
+[INSERT], 99thPercentileLatency(us), 33
+[INSERT], Return=OK, 1
