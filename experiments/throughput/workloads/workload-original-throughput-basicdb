@@ -1,0 +1,17 @@
+recordcount=10000
+operationcount=100000
+
+workload=com.yahoo.ycsb.workloads.ReplayWorkload
+
+readallfields=true
+writeallfields=true
+readproportion=1
+updateproportion=0
+scanproportion=0
+insertproportion=0
+requestdistribution=uniform
+
+tracefile=experiments/throughput/traces/trace_100k.dat
+sizefromtrace=true
+withtimestamp=false
+ascache=false
