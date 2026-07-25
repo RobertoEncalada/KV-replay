@@ -1,0 +1,8 @@
+threads,original_throughput,ported_throughput,ratio,difference_percent,original_gain_percent,ported_gain_percent,original_read_p95_us,ported_read_p95_us,same_operations,same_statuses
+1,2534.40,3010.67,1.187922,18.79,,,0.00,336.00,True,True
+2,3870.99,4409.72,1.139171,13.92,52.74,46.47,1000.00,926.00,True,True
+4,6606.59,6610.96,1.000661,0.07,70.67,49.92,1000.00,1845.00,True,True
+8,14173.14,12329.24,0.869902,-13.01,114.53,86.50,0.00,1227.00,True,False
+16,31815.72,28844.21,0.906602,-9.34,124.48,133.95,0.00,707.00,True,False
+32,42227.95,40544.92,0.960144,-3.99,32.73,40.57,1000.00,1168.00,True,False
+64,52554.13,52290.32,0.994980,-0.50,24.45,28.97,2000.00,1979.00,True,False

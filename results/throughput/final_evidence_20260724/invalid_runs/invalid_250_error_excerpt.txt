@@ -1,0 +1,32 @@
+Errores observados en la ejecución original con 250 hilos:
+
+redis.clients.jedis.exceptions.JedisConnectionException: java.net.ConnectException: Connection refused: getsockopt
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+redis.clients.jedis.exceptions.JedisConnectionException: java.net.ConnectException: Connection refused: getsockopt
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+redis.clients.jedis.exceptions.JedisConnectionException: java.net.ConnectException: Connection refused: getsockopt
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+redis.clients.jedis.exceptions.JedisConnectionException: java.net.ConnectException: Connection refused: getsockopt
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+redis.clients.jedis.exceptions.JedisConnectionException: java.net.ConnectException: Connection refused: getsockopt
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+redis.clients.jedis.exceptions.JedisConnectionException: java.net.ConnectException: Connection refused: getsockopt
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+redis.clients.jedis.exceptions.JedisConnectionException: java.net.ConnectException: Connection refused: getsockopt
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+redis.clients.jedis.exceptions.JedisConnectionException: java.net.ConnectException: Connection refused: getsockopt
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+redis.clients.jedis.exceptions.JedisConnectionException: java.net.ConnectException: Connection refused: getsockopt
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+redis.clients.jedis.exceptions.JedisConnectionException: java.net.ConnectException: Connection refused: getsockopt
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+redis.clients.jedis.exceptions.JedisConnectionException: java.net.ConnectException: Connection refused: getsockopt
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+redis.clients.jedis.exceptions.JedisConnectionException: java.net.ConnectException: Connection refused: getsockopt
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+redis.clients.jedis.exceptions.JedisConnectionException: java.net.ConnectException: Connection refused: getsockopt
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+redis.clients.jedis.exceptions.JedisConnectionException: java.net.ConnectException: Connection refused: getsockopt
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+redis.clients.jedis.exceptions.JedisConnectionException: java.net.ConnectException: Connection refused: getsockopt
+Caused by: java.net.ConnectException: Connection refused: getsockopt

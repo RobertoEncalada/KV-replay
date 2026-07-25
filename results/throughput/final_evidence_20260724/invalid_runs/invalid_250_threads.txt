@@ -1,0 +1,24 @@
+Ejecución inválida: versión original, 250 hilos.
+
+Configuración:
+- Operaciones solicitadas: 1000000
+- Hilos: 250
+- Operaciones asignadas por hilo: 4000
+
+Resultado:
+- Operaciones ejecutadas: 824000
+- Hilos que completaron: 206
+- Hilos que no completaron: 44
+- Runtime reportado: 12101 ms
+- ProcessExitCode: 0
+
+El log contiene múltiples errores:
+- JedisConnectionException
+- Connection refused
+- No buffer space available (maximum connections reached?)
+
+El código de salida 0 no representa éxito funcional, porque la versión
+original no propagó los fallos de conexión de los hilos. Esta corrida no
+debe utilizarse para calcular throughput ni comparar versiones.
+
+El rango estable observado en este entorno termina en 200 hilos.

@@ -1,0 +1,11 @@
+Experiment: Confirmatory ReplayWorkload concurrency comparison
+Selection root: /c/dev/KV-replay/results/throughput/replay_valkey_1m_practical_selection_20260724_185321
+Thread levels: 125 160 200
+Pairs per level: 10
+Operations per run: 1000000
+Valkey restart before each run: yes
+Valkey FLUSHALL before each run: yes
+DBSIZE verified as zero: yes
+Order: counterbalanced
+Pause between versions: 5 seconds
+Restart stabilization: 5 seconds

@@ -3,23 +3,39 @@ target
 
 # ignore output files from testing
 output*
-
 # ignore standard Eclipse files
 .project
 .classpath
 .settings
 .checkstyle
-
 # ignore standard IntelliJ files
 .idea/
 *.iml
 *.ipr
 *.iws
-
 # ignore standard Vim and Emacs temp files
 *.swp
 *~
-
 # ignore standard Mac OS X files/dirs
 .DS_Store
 /differentbin/
+# Paquetes locales de evidencia
+report_bundle_*/
+report_bundle_*.zip
+# Python
+__pycache__/
+*.pyc
+# Backups y versiones temporales
+backups/
+scripts/throughput/*.before_*
+# Trazas grandes generadas localmente
+experiments/throughput/traces/trace_1m_ops_100k_keys.dat
+# Rutas absolutas y punteros locales
+results/throughput/latest_*.txt
+# Resultados crudos generados por experimentos
+results/throughput/archive_before_*/
+results/throughput/paired_test_environment/
+results/throughput/paired_experiments_before_restart_test.txt
+results/throughput/replay_basicdb_1m_*/
+results/throughput/replay_valkey_1m_*/
+# Paquetes locales para el informe

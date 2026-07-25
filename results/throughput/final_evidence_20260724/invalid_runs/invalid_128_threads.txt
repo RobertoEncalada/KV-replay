@@ -1,0 +1,23 @@
+Hallazgo en la configuración de 128 hilos.
+
+Versión original:
+- Operaciones solicitadas: 1000000
+- Operaciones ejecutadas: 999936
+- Operaciones faltantes: 64
+- Runtime: 15530 ms
+- ProcessExitCode: 0
+
+Versión portada:
+- Operaciones ejecutadas: 1000000
+- Runtime: 15548 ms
+- Throughput: 64316.95 ops/s
+
+La versión original asigna floor(operationcount/threadcount)
+operaciones a cada hilo. Para 128 hilos:
+
+1000000 / 128 = 7812, residuo 64
+7812 * 128 = 999936
+
+La versión portada conserva el total de 1000000 operaciones.
+Por esta razón, el par de 128 hilos no se utiliza en la
+comparación estadística de throughput.

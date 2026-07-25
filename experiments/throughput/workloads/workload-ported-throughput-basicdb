@@ -1,5 +1,5 @@
-recordcount=10000
-operationcount=100000
+recordcount=100000
+operationcount=1000000
 
 workload=site.ycsb.workloads.ReplayWorkload
 
@@ -11,7 +11,7 @@ scanproportion=0
 insertproportion=0
 requestdistribution=uniform
 
-tracefile=experiments/throughput/traces/trace_100k.dat
+tracefile=experiments/throughput/traces/trace_1m_ops_100k_keys.dat
 sizefromtrace=true
 withtimestamp=false
 ascache=false
