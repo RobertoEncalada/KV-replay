@@ -106,6 +106,30 @@ public abstract class Workload {
   public abstract boolean doTransaction(DB db, Object threadstate);
 
   /**
+   * Sets the initial time used by workloads that schedule trace events.
+   * Normal workloads do not require this hook.
+   */
+  public void setStartTime() {
+  }
+
+  /**
+   * Stops accepting new events in workloads backed by a scheduler.
+   * Normal workloads do not require this hook.
+   */
+  public void shutdownScheduler() {
+  }
+
+  /**
+   * Indicates whether all scheduled events have finished.
+   *
+   * @return true for workloads that do not use a scheduler
+   */
+  public boolean isSchedulerTerminated() {
+    return true;
+  }
+
+
+  /**
    * Allows scheduling a request to stop the workload.
    */
   public void requestStop() {

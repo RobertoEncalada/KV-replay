@@ -117,6 +117,10 @@ public class ClientThread implements Runnable {
       if (dotransactions) {
         long startTimeNanos = System.nanoTime();
 
+        // Required by timestamp-based trace replay workloads.
+        // This is a no-op for regular YCSB workloads.
+        workload.setStartTime();
+
         while (((opcount == 0) || (opsdone < opcount)) && !workload.isStopRequested()) {
 
           if (!workload.doTransaction(db, workloadstate)) {
@@ -126,6 +130,14 @@ public class ClientThread implements Runnable {
           opsdone++;
 
           throttleNanos(startTimeNanos);
+        }
+
+        // Stop accepting new scheduled events.
+        workload.shutdownScheduler();
+
+        // Wait before db.cleanup() closes the connection.
+        while (!workload.isSchedulerTerminated()) {
+          LockSupport.parkNanos(1_000_000L);
         }
       } else {
         long startTimeNanos = System.nanoTime();
