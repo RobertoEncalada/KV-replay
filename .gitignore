@@ -39,3 +39,19 @@ results/throughput/paired_experiments_before_restart_test.txt
 results/throughput/replay_basicdb_1m_*/
 results/throughput/replay_valkey_1m_*/
 # Paquetes locales para el informe
+
+results/**/*.txt
+results/port_open_loop/paired_original_port_*/
+results/port_open_loop/pilot_original_pollfix/
+results/port_open_loop/scaling_*/
+results/throughput/diagnostic*/
+results/throughput/java_socket_*/
+
+# Generated diagnostic and benchmark results
+results/diagnostic/
+results/real_trace/
+results/saturation/
+results/trace_inventory/
+
+# Generated saturation trace
+workloads/saturation/youtube_30000_read_extended.dat

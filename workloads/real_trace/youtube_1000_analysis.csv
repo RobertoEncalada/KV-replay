@@ -1,0 +1,17 @@
+metric,value
+events,1000
+unique_keys,752
+repeated_events,248
+read_operations,1000
+timestamp_min,1201639675.424053
+timestamp_max,1201641367.594821
+timestamp_span_seconds,1692.1707680225372
+mean_interarrival_seconds,1.6938646326551925
+minimum_interarrival_seconds,0.0019369125366210938
+maximum_interarrival_seconds,81.65847897529602
+monotonic_violations,0
+zero_deltas,0
+zero_size_events,6
+minimum_size,0
+maximum_size,3801
+maximum_key_length,11
