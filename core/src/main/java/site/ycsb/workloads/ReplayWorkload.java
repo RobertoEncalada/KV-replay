@@ -18,6 +18,7 @@
 package site.ycsb.workloads;
 
 import java.util.Properties;
+import java.util.concurrent.ThreadLocalRandom;
 
 import site.ycsb.*;
 import site.ycsb.generator.CounterGenerator;
@@ -173,7 +174,23 @@ public class ReplayWorkload extends Workload
 	 */
 	public static final String AS_CACHE_PROPERTY_DEFAULT="false";
 
+    /**
+     * Minimum simulated backend delay in milliseconds.
+     */
+    public static final String BACKEND_DELAY_MIN_MS_PROPERTY =
+        "backenddelayminms";
+    public static final String BACKEND_DELAY_MIN_MS_PROPERTY_DEFAULT = "0";
+
+    /**
+     * Maximum simulated backend delay in milliseconds.
+     */
+    public static final String BACKEND_DELAY_MAX_MS_PROPERTY =
+        "backenddelaymaxms";
+    public static final String BACKEND_DELAY_MAX_MS_PROPERTY_DEFAULT = "0";
+
 	boolean ascache;
+    private long backendDelayMinMs;
+    private long backendDelayMaxMs;
 
 	/**
 	 * The name of the property for deciding if use the timestamp/delays from the tracefile, default is false.
@@ -453,6 +470,26 @@ public class ReplayWorkload extends Workload
 		// EBG - 2016-06-04
 		// Properties for cache behaviour and for using timestamp from tracefile
 		ascache=Boolean.parseBoolean(p.getProperty(AS_CACHE_PROPERTY,AS_CACHE_PROPERTY_DEFAULT));
+
+            backendDelayMinMs = Long.parseLong(
+                p.getProperty(
+                    BACKEND_DELAY_MIN_MS_PROPERTY,
+                    BACKEND_DELAY_MIN_MS_PROPERTY_DEFAULT));
+
+            backendDelayMaxMs = Long.parseLong(
+                p.getProperty(
+                    BACKEND_DELAY_MAX_MS_PROPERTY,
+                    BACKEND_DELAY_MAX_MS_PROPERTY_DEFAULT));
+
+            if (backendDelayMinMs < 0 || backendDelayMaxMs < 0) {
+                throw new WorkloadException(
+                    "Backend delay must be greater than or equal to 0");
+            }
+
+            if (backendDelayMinMs > backendDelayMaxMs) {
+                throw new WorkloadException(
+                    "backenddelayminms must be <= backenddelaymaxms");
+            }
 		withtimestamp=Boolean.parseBoolean(p.getProperty(WITH_TIMESTAMP_PROPERTY,WITH_TIMESTAMP_PROPERTY_DEFAULT));
 		withsleep=Boolean.parseBoolean(p.getProperty(WITH_SLEEP_PROPERTY,WITH_SLEEP_PROPERTY_DEFAULT));
 		
@@ -805,6 +842,36 @@ public class ReplayWorkload extends Workload
         return keynum;
     }
         //modificado 16/11/2016 jose viteri
+    /**
+     * Simulates backend latency after a cache miss.
+     */
+    private void applyBackendDelay()
+    {
+            if (backendDelayMaxMs == 0) {
+                    return;
+            }
+
+            long delayMs;
+
+            if (backendDelayMinMs == backendDelayMaxMs) {
+                    delayMs = backendDelayMinMs;
+            } else {
+                    delayMs = ThreadLocalRandom.current().nextLong(
+                        backendDelayMinMs,
+                        backendDelayMaxMs + 1);
+            }
+
+            Measurements.getMeasurements().measure(
+                "BACKEND_DELAY", (int) Math.min(Integer.MAX_VALUE,
+                    delayMs * 1000));
+
+            try {
+                    Thread.sleep(delayMs);
+            } catch (InterruptedException e) {
+                    Thread.currentThread().interrupt();
+            }
+    }
+
 	public void doTransactionRead(DB db, String keyname, int fieldSize)
 	{
 		HashSet<String> fields=null;
@@ -824,6 +891,8 @@ public class ReplayWorkload extends Workload
 
 		// EBG - 07/12/2015 - If working AS_CACHE and get result is empty, Insert the record. 
     		if (ascache && cells.isEmpty()) {
+                    // Simulate backend access before filling the cache.
+                    applyBackendDelay();
                     //modificado jose viteri 16/11/16
 		   doTransactionInsert(db,keyname, fieldSize);
     		}
