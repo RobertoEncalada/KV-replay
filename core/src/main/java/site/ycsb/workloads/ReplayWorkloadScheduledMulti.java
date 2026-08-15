@@ -48,6 +48,7 @@ import java.io.FileReader;
 import java.util.concurrent.Executors;
 import java.util.concurrent.ScheduledExecutorService;
 import java.util.concurrent.TimeUnit;
+import java.util.concurrent.ThreadLocalRandom;
 
 import java.util.concurrent.atomic.AtomicInteger;
 import java.sql.Timestamp;
@@ -177,7 +178,23 @@ public class ReplayWorkloadScheduledMulti extends Workload
 	 */
 	public static final String AS_CACHE_PROPERTY_DEFAULT="false";
 
+    /**
+     * Minimum simulated backend delay in milliseconds.
+     */
+    public static final String BACKEND_DELAY_MIN_MS_PROPERTY =
+        "backenddelayminms";
+    public static final String BACKEND_DELAY_MIN_MS_PROPERTY_DEFAULT = "0";
+
+    /**
+     * Maximum simulated backend delay in milliseconds.
+     */
+    public static final String BACKEND_DELAY_MAX_MS_PROPERTY =
+        "backenddelaymaxms";
+    public static final String BACKEND_DELAY_MAX_MS_PROPERTY_DEFAULT = "0";
+
 	boolean ascache;
+    private long backendDelayMinMs;
+    private long backendDelayMaxMs;
 
 	/**
 	 * The name of the property for deciding if use the timestamp/delays from the tracefile, default is false.
@@ -265,6 +282,13 @@ public class ReplayWorkloadScheduledMulti extends Workload
     /** Operaciones programadas que finalizaron. */
     private final AtomicInteger completedOperations =
         new AtomicInteger(0);
+
+    /** Tasks currently waiting or executing in the scheduler. */
+    private final AtomicInteger pendingScheduledTasks =
+        new AtomicInteger(0);
+
+    /** True after ClientThread finishes submitting trace requests. */
+    private volatile boolean submissionsFinished = false;
 
 	private long startTime = -1;
 	private long currentTime = -1;
@@ -520,6 +544,26 @@ public class ReplayWorkloadScheduledMulti extends Workload
 
 		// Properties for cache behaviour and for using timestamp from tracefile
 		ascache=Boolean.parseBoolean(p.getProperty(AS_CACHE_PROPERTY,AS_CACHE_PROPERTY_DEFAULT));
+
+            backendDelayMinMs = Long.parseLong(
+                p.getProperty(
+                    BACKEND_DELAY_MIN_MS_PROPERTY,
+                    BACKEND_DELAY_MIN_MS_PROPERTY_DEFAULT));
+
+            backendDelayMaxMs = Long.parseLong(
+                p.getProperty(
+                    BACKEND_DELAY_MAX_MS_PROPERTY,
+                    BACKEND_DELAY_MAX_MS_PROPERTY_DEFAULT));
+
+            if (backendDelayMinMs < 0 || backendDelayMaxMs < 0) {
+                throw new WorkloadException(
+                    "Backend delay must be greater than or equal to 0");
+            }
+
+            if (backendDelayMinMs > backendDelayMaxMs) {
+                throw new WorkloadException(
+                    "backenddelayminms must be <= backenddelaymaxms");
+            }
 		withtimestamp=Boolean.parseBoolean(p.getProperty(WITH_TIMESTAMP_PROPERTY,WITH_TIMESTAMP_PROPERTY_DEFAULT));
 		timestampfactor=Integer.parseInt(p.getProperty(TIMESTAMP_FACTOR_PROPERTY,TIMESTAMP_FACTOR_PROPERTY_DEFAULT));
 		instances=Integer.parseInt(p.getProperty(INSTANCES_PROPERTY,INSTANCES_PROPERTY_DEFAULT));
@@ -832,7 +876,16 @@ public class ReplayWorkloadScheduledMulti extends Workload
 
 		// Schedule the event
 		// System.out.println(dbkey + "," + trace[2] + "," + sleeptime + "," + delay);
-		scheduler.schedule(new ScheduledEvent(db, op, dbkey, fieldSize), delay, TimeUnit.MILLISECONDS);
+		pendingScheduledTasks.incrementAndGet();
+		try {
+		    scheduler.schedule(
+		        new ScheduledEvent(db, op, dbkey, fieldSize),
+		        delay,
+		        TimeUnit.MILLISECONDS);
+		} catch (RuntimeException e) {
+		    pendingScheduledTasks.decrementAndGet();
+		    throw e;
+		}
 
 		return true;
 	}
@@ -843,50 +896,144 @@ public class ReplayWorkloadScheduledMulti extends Workload
  	 *
  	 */
   	class ScheduledEvent implements Runnable {
-	    private String op = null;
-	    private String dbkey = null;
-	    private DB db = null;
-            private Integer fieldSize = null;
-        
-	    public ScheduledEvent(DB database, String operation, String key, int fieldSize) {
-		op = operation;
-		dbkey = key;
-		db = database;
-                this.fieldSize = fieldSize;
-	    }
-	    
-	    @Override
-	    public void run() {
-		//System.out.println(new Timestamp(System.currentTimeMillis()) + "," + dbkey);
-                if (op.compareTo("READ")==0)
-                {
-                	doTransactionRead(db,dbkey, fieldSize);
-                }
-                else if (op.compareTo("UPDATE")==0)
-                {
-                        doTransactionUpdate(db,dbkey, fieldSize);
-                }
-                else if (op.compareTo("INSERT")==0)
-                {
-                        doTransactionInsert(db,dbkey, fieldSize);
-                }
-                else if (op.compareTo("SCAN")==0)
-                {
-                        doTransactionScan(db,dbkey);
-                }
-                else
-                {
-                        doTransactionReadModifyWrite(db,dbkey, fieldSize);
-                }
-                //increment number of operations done
-                completedOperations.incrementAndGet();
-	    } 
-	}
+        private String op = null;
+        private String dbkey = null;
+        private DB db = null;
+        private Integer fieldSize = null;
 
-	/* Method to run a shutdown for the scheduler */
+        public ScheduledEvent(
+            DB database,
+            String operation,
+            String key,
+            int fieldSize) {
+
+            op = operation;
+            dbkey = key;
+            db = database;
+            this.fieldSize = fieldSize;
+        }
+
+        @Override
+        public void run() {
+            boolean completionDeferred = false;
+
+            try {
+                if (op.compareTo("READ") == 0) {
+                    completionDeferred =
+                        doTransactionReadScheduled(
+                            db,
+                            dbkey,
+                            fieldSize);
+                } else if (op.compareTo("UPDATE") == 0) {
+                    doTransactionUpdate(
+                        db,
+                        dbkey,
+                        fieldSize);
+                } else if (op.compareTo("INSERT") == 0) {
+                    doTransactionInsert(
+                        db,
+                        dbkey,
+                        fieldSize);
+                } else if (op.compareTo("SCAN") == 0) {
+                    doTransactionScan(
+                        db,
+                        dbkey);
+                } else {
+                    doTransactionReadModifyWrite(
+                        db,
+                        dbkey,
+                        fieldSize);
+                }
+
+                if (!completionDeferred) {
+                    completedOperations.incrementAndGet();
+                }
+            } finally {
+                pendingScheduledTasks.decrementAndGet();
+                tryShutdownScheduler();
+            }
+        }
+    }
+
+    /**
+     * Generates the simulated backend latency for one cache miss.
+     */
+    private long nextBackendDelayMs()
+    {
+            if (backendDelayMaxMs == 0) {
+                    return 0;
+            }
+
+            long delayMs;
+
+            if (backendDelayMinMs == backendDelayMaxMs) {
+                    delayMs = backendDelayMinMs;
+            } else {
+                    delayMs = ThreadLocalRandom.current().nextLong(
+                        backendDelayMinMs,
+                        backendDelayMaxMs + 1);
+            }
+
+            _measurements.measure(
+                "BACKEND_DELAY",
+                (int) Math.min(
+                    Integer.MAX_VALUE,
+                    delayMs * 1000));
+
+            return delayMs;
+    }
+
+    /**
+     * Tries to close the scheduler after all trace and backend tasks finish.
+     */
+    private void tryShutdownScheduler()
+    {
+            if (submissionsFinished
+                && pendingScheduledTasks.get() == 0
+                && !scheduler.isShutdown()) {
+                    scheduler.shutdown();
+            }
+    }
+
+    /**
+     * Cache fill executed after the simulated backend latency.
+     */
+    class BackendFillEvent implements Runnable {
+            private final DB db;
+            private final String dbkey;
+            private final int fieldSize;
+
+            BackendFillEvent(
+                DB database,
+                String key,
+                int size) {
+
+                    db = database;
+                    dbkey = key;
+                    fieldSize = size;
+            }
+
+            @Override
+            public void run() {
+                    try {
+                            doTransactionInsert(
+                                db,
+                                dbkey,
+                                fieldSize);
+
+                            completedOperations.incrementAndGet();
+                    } finally {
+                            pendingScheduledTasks.decrementAndGet();
+                            tryShutdownScheduler();
+                    }
+            }
+    }
+
+    /* Method to run a shutdown for the scheduler */
 	public void shutdownScheduler() {
-		scheduler.shutdown();
- 	}
+            submissionsFinished = true;
+            tryShutdownScheduler();
+    }
 
 	/* Method to check if the scheduler is terminated */
 	public boolean isSchedulerTerminated() {
@@ -958,8 +1105,26 @@ public class ReplayWorkloadScheduledMulti extends Workload
     }
 
         //modificado jose viteri 30/11/2016
-	public void doTransactionRead(DB db, String keyname, int fieldSize)
-	{
+	public void doTransactionRead(
+        DB db,
+        String keyname,
+        int fieldSize)
+    {
+            doTransactionReadScheduled(
+                db,
+                keyname,
+                fieldSize);
+    }
+
+    /**
+     * Executes an open-loop read and reports whether completion was deferred
+     * because of simulated backend latency.
+     */
+    private boolean doTransactionReadScheduled(
+        DB db,
+        String keyname,
+        int fieldSize)
+    {
 		HashSet<String> fields=null;
 
 		if (!readallfields)
@@ -976,18 +1141,48 @@ public class ReplayWorkloadScheduledMulti extends Workload
 		db.read(table,keyname,fields,cells);
 
 		// EBG - 07/12/2015 - If working AS_CACHE and get result is empty, Insert the record. 
-    		if (ascache && cells.isEmpty()) {
-                    //System.out.println(keyname);
-                    //System.out.println(fieldSize);
-		   doTransactionInsert(db,keyname, fieldSize);
-    		}
+            boolean completionDeferred = false;
+
+                    if (ascache && cells.isEmpty()) {
+                            long backendDelayMs =
+                                nextBackendDelayMs();
+
+                            if (backendDelayMs == 0) {
+                                    // Preserve original behavior.
+                                    doTransactionInsert(
+                                        db,
+                                        keyname,
+                                        fieldSize);
+                            } else {
+                                    // The backend wait must not block
+                                    // arrivals in the open-loop scheduler.
+                                    pendingScheduledTasks.incrementAndGet();
+
+                                    try {
+                                            scheduler.schedule(
+                                                new BackendFillEvent(
+                                                    db,
+                                                    keyname,
+                                                    fieldSize),
+                                                backendDelayMs,
+                                                TimeUnit.MILLISECONDS);
+                                    } catch (RuntimeException e) {
+                                            pendingScheduledTasks
+                                                .decrementAndGet();
+                                            throw e;
+                                    }
+
+                                    completionDeferred = true;
+                            }
+                    }
 
     		if (dataintegrity) {
     		  verifyRow(keyname, cells, fieldSize);
     		}
-	}
-	
-        
+
+                return completionDeferred;
+    }
+
         //modificado jose viteri 30/11/2016
 	public void doTransactionReadModifyWrite(DB db, String keynameX, int fieldSize)
 	{
