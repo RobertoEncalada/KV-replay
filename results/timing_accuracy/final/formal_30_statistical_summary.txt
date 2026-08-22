@@ -1,0 +1,76 @@
+==============================================
+FORMAL TIMING ACCURACY SUMMARY
+==============================================
+Paired repetitions: 30
+
+Runtime
+  original: mean=10064.466667  sd=9.579912
+  port:     mean=10062.900000  sd=13.396731
+  paired port-original: -1.566667
+  95% CI difference: [-8.220168, +5.086835]
+
+Throughput
+  original: mean=99.359550  sd=0.094601
+  port:     mean=99.375101  sd=0.131914
+  paired port-original: +0.015552
+  95% CI difference: [-0.050024, +0.081127]
+
+Timing mean error
+  original: mean=7.614696  sd=2.088732
+  port:     mean=8.181576  sd=4.014218
+  paired port-original: +0.566880
+  95% CI difference: [-1.238502, +2.372261]
+
+Timing median error
+  original: mean=6.776283  sd=2.446025
+  port:     mean=6.325483  sd=4.487461
+  paired port-original: -0.450800
+  95% CI difference: [-2.578673, +1.677073]
+
+Timing P90
+  original: mean=10.209100  sd=2.104100
+  port:     mean=12.762800  sd=5.855174
+  paired port-original: +2.553700
+  95% CI difference: [+0.116286, +4.991114]
+
+Timing P95
+  original: mean=15.128233  sd=4.898941
+  port:     mean=21.544167  sd=10.215109
+  paired port-original: +6.415933
+  95% CI difference: [+2.641991, +10.189876]
+
+Interarrival mean
+  original: mean=9.999117  sd=0.006319
+  port:     mean=9.997360  sd=0.012125
+  paired port-original: -0.001757
+  95% CI difference: [-0.007440, +0.003926]
+
+Interarrival MAE
+  original: mean=4.787665  sd=0.954052
+  port:     mean=6.398755  sd=0.175669
+  paired port-original: +1.611090
+  95% CI difference: [+1.264147, +1.958033]
+
+Interarrival median error
+  original: mean=3.967567  sd=1.933761
+  port:     mean=5.741300  sd=0.087410
+  paired port-original: +1.773733
+  95% CI difference: [+1.055429, +2.492037]
+
+Interarrival P90 error
+  original: mean=8.943567  sd=0.066287
+  port:     mean=8.991867  sd=0.051501
+  paired port-original: +0.048300
+  95% CI difference: [+0.024477, +0.072123]
+
+Final drift
+  original: mean=-0.881967  sd=6.312864
+  port:     mean=-2.637600  sd=12.112955
+  paired port-original: -1.755633
+  95% CI difference: [-7.432859, +3.921593]
+
+Throughput relative difference
+  mean=+0.0158%
+  median=+0.0398%
+  min=-0.6327%
+  max=+0.2787%
