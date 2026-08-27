@@ -1,0 +1,63 @@
+# Copyright (c) 2010 Yahoo! Inc. All rights reserved.
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+# http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
+# KV-replay open-loop workload template.
+#
+# Expected trace format:
+# OPERATION,KEY,TIMESTAMP,SIZE
+#
+# Example:
+# READ,key1,0,100
+# READ,key2,10,100
+
+recordcount=1000
+operationcount=1000
+
+# Open-loop replay workload.
+workload=site.ycsb.workloads.ReplayWorkloadScheduledMulti
+
+readallfields=true
+
+readproportion=1
+updateproportion=0
+scanproportion=0
+insertproportion=0
+
+requestdistribution=zipfian
+
+# Replace this value with the path to the trace to replay.
+tracefile=workloads/workload-replay_example-tracefile.dat
+
+# Treat the datastore as a cache when enabled.
+ascache=true
+
+# Use timestamps from the trace.
+withtimestamp=true
+
+# Timestamp conversion factor.
+# Use 1 when timestamps are expressed in milliseconds.
+timestampfactor=1
+
+# Scale trace interarrival times.
+# < 1.0 increases replay rate.
+# > 1.0 decreases replay rate.
+temporalscaling=1.0
+
+# Multi-instance configuration.
+instances=1
+instanceid=0
+
+# Optional absolute scheduler reference time.
+# If omitted, the workload uses its default value.
+# startdatetime=2000-01-01 00:00:00:000

@@ -40,6 +40,7 @@ public class ClientThread implements Runnable {
   private int opsdone;
   private int threadid;
   private int threadcount;
+  private int instances;
   private Object workloadstate;
   private Properties props;
   private long targetOpsTickNs;
@@ -68,6 +69,14 @@ public class ClientThread implements Runnable {
       targetOpsTickNs = (long) (1000000 / targetOpsPerMs);
     }
     this.props = props;
+    instances = Integer.parseInt(
+        this.props.getProperty("instances", "1")
+    );
+    if (instances < 1) {
+      throw new IllegalArgumentException(
+          "instances must be greater than or equal to 1"
+      );
+    }
     measurements = Measurements.getMeasurements();
     spinSleep = Boolean.valueOf(this.props.getProperty("spin.sleep", "false"));
     this.completeLatch = completeLatch;
@@ -117,7 +126,14 @@ public class ClientThread implements Runnable {
       if (dotransactions) {
         long startTimeNanos = System.nanoTime();
 
-        while (((opcount == 0) || (opsdone < opcount)) && !workload.isStopRequested()) {
+        // Required by timestamp-based trace replay workloads.
+        // This is a no-op for regular YCSB workloads.
+        workload.setStartTime();
+
+        // Preserve the ClientMulti multi-instance semantics:
+        // each instance executes its round-robin share of operationcount.
+        while (((opcount == 0) || (opsdone < opcount / instances))
+            && !workload.isStopRequested()) {
 
           if (!workload.doTransaction(db, workloadstate)) {
             break;
@@ -126,6 +142,14 @@ public class ClientThread implements Runnable {
           opsdone++;
 
           throttleNanos(startTimeNanos);
+        }
+
+        // Stop accepting new scheduled events.
+        workload.shutdownScheduler();
+
+        // Wait before db.cleanup() closes the connection.
+        while (!workload.isSchedulerTerminated()) {
+          LockSupport.parkNanos(1_000_000L);
         }
       } else {
         long startTimeNanos = System.nanoTime();
@@ -180,7 +204,13 @@ public class ClientThread implements Runnable {
    * The total amount of work this thread is still expected to do.
    */
   int getOpsTodo() {
-    int todo = opcount - opsdone;
+    int effectiveOpcount = opcount;
+
+    if (dotransactions && opcount != 0) {
+      effectiveOpcount = opcount / instances;
+    }
+
+    int todo = effectiveOpcount - opsdone;
     return todo < 0 ? 0 : todo;
   }
 }
