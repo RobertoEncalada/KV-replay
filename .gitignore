@@ -4,16 +4,22 @@ target
 # ignore output files from testing
 output*
 
-# ignore standard eclipse
+# ignore standard Eclipse files
 .project
 .classpath
 .settings
+.checkstyle
 
-# ignore tracefiles (too big)
-workloads/*.dat
+# ignore standard IntelliJ files
+.idea/
+*.iml
+*.ipr
+*.iws
 
-# ignore log files from testing (too big)
-log-*
+# ignore standard Vim and Emacs temp files
+*.swp
+*~
 
-# ignore d.dat file (output from run)
-d.dat
+# ignore standard Mac OS X files/dirs
+.DS_Store
+/differentbin/
