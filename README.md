@@ -31,7 +31,7 @@ Getting Started
     To build a single database binding:
 
     ```sh
-    mvn -pl com.yahoo.ycsb:redis-binding -am clean package
+    mvn -pl redis -am -DskipTests -Dcheckstyle.skip=true package
     ```
 
 3. Set up a database to benchmark. There is a README file under each binding directory.
@@ -39,13 +39,13 @@ Getting Started
 4. Set up the configuration file for KV-replay. There is a template configuration file in **workloads/workload-replay_template**. The basic configuration lines, for full-speed and closed-loop model, are:
 
    ```
-   workload=com.yahoo.ycsb.workloads.ReplayWorkload
+   workload=site.ycsb.workloads.ReplayWorkload
    tracefile=workloads/<trace filename>
    ```
 5. Run KV-replay command (example for Redis database in localhost). 
     
     ```sh
-    bin/kv-replay run redis -P workloads/workload-replay_template -p "redis.host=127.0.0.1" -p "redis.port=6379"
+    ./bin/ycsb.sh run redis -P workloads/workload-replay_template -p "redis.host=127.0.0.1" -p "redis.port=6379"
     ```
 
 Additional Configurations
@@ -80,13 +80,13 @@ Replay model is defined by the dependency between events. In the *Open Loop Mode
 To select the *closed* loop model, use the following line in the configuration file:
 
    ```
-   workload=com.yahoo.ycsb.workloads.ReplayWorkload
+   workload=site.ycsb.workloads.ReplayWorkload
    ```
 
 Otherwise, to select the *open* loop model, use the following configuration:
 
    ```
-   workload=com.yahoo.ycsb.workloads.ReplayWorkloadScheduledMulti
+   workload=site.ycsb.workloads.ReplayWorkloadScheduledMulti
    ```
 
 ### Temporal Scaling
@@ -115,15 +115,15 @@ Please note that each of the replayer instances must have its own KV-replay fold
 
    ```sh
    cd KV-replay-1
-   bin/kv-replay run redis -P workloads/workload-replay_template -p "redis.host=127.0.0.1" -p "redis.port=6379" -p "instances=3" -p "instanceid=1" -p startdatetime="2016-01-01 00:00:00:000" &
+   ./bin/ycsb.sh run redis -P workloads/workload-replayScheduler_template -p "redis.host=127.0.0.1" -p "redis.port=6379" -p "instances=3" -p "instanceid=1" -p startdatetime="2016-01-01 00:00:00:000" &
    cd ..
 
    cd KV-replay-2
-   bin/kv-replay run redis -P workloads/workload-replay_template -p "redis.host=127.0.0.1" -p "redis.port=6379" -p "instances=3" -p "instanceid=2" -p startdatetime="2016-01-01 00:00:00:000" &
+   ./bin/ycsb.sh run redis -P workloads/workload-replayScheduler_template -p "redis.host=127.0.0.1" -p "redis.port=6379" -p "instances=3" -p "instanceid=2" -p startdatetime="2016-01-01 00:00:00:000" &
    cd ..
 
    cd KV-replay-3
-   bin/kv-replay run redis -P workloads/workload-replay_template -p "redis.host=127.0.0.1" -p "redis.port=6379" -p "instances=3" -p "instanceid=3" -p startdatetime="2016-01-01 00:00:00:000" &
+   ./bin/ycsb.sh run redis -P workloads/workload-replayScheduler_template -p "redis.host=127.0.0.1" -p "redis.port=6379" -p "instances=3" -p "instanceid=3" -p startdatetime="2016-01-01 00:00:00:000" &
    cd ..
    ```
 
